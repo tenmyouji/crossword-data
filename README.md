@@ -14,11 +14,15 @@ required. The schema and seed data are checked in so anyone can rebuild it.
 |------|------------|
 | `crossword.db` | The generated SQLite database (committed). |
 | `schema.sql` | Table / index / view definitions. |
-| `build_db.py` | Rebuilds `crossword.db` from `schema.sql` + the CSV seeds. |
+| `build_db.py` | Rebuilds `crossword.db` from `schema.sql` + the CSV seeds + bundled word lists. |
+| `import_wordlist.py` | Merge any `WORD;SCORE` (or plain) word list into `answers`. |
 | `data/sources.csv` | Clue publishers (NYT, LAT, …). |
-| `data/answers.csv` | Word list: `answer, score`. |
+| `data/answers.csv` | Curated word-list seed: `answer, score`. |
 | `data/clues.csv` | Historical clues: `answer, source, clue, pub_date, day_of_week`. |
+| `wordlists/common.owl` | Bundled 5k common-word list (public-domain source; see docs). |
 | `queries.sql` | Example constructor queries. |
+| `docs/construction-algorithms.md` | How crosswords are constructed (CSP fill) and how it maps here. |
+| `docs/wordlists.md` | Word-list sources, licensing, and how to import more. |
 
 ## Schema
 
@@ -44,9 +48,12 @@ date, nullable), `day_of_week` (nullable; NYT-style difficulty proxy)
 python3 build_db.py
 ```
 
-Uses only the Python standard library (`sqlite3` + `csv`) — no dependencies. The
-script is idempotent: it deletes and recreates `crossword.db` from the CSV
-seeds. To add data, edit the CSVs under `data/` and re-run it.
+Uses only the Python standard library — no dependencies. The script is
+idempotent: it deletes and recreates `crossword.db` from the CSV seeds under
+`data/` plus any word lists under `wordlists/` (currently ~5,048 answers). To add
+data, edit the CSVs and/or drop a `WORD;SCORE` list into `wordlists/`, then re-run
+it. To merge a list into an existing DB without a full rebuild, use
+`import_wordlist.py` (see [`docs/wordlists.md`](docs/wordlists.md)).
 
 ## Querying
 
@@ -67,9 +74,19 @@ python3 -c "import sqlite3; [print(r) for r in sqlite3.connect('crossword.db').e
 See `queries.sql` for more (top fills by length, most-clued answers, the summary
 view, late-week/hard entries).
 
-## Note on the seed data
+## How crosswords are constructed
 
-The committed data is a small, illustrative starter set (a handful of sources,
-~60 common answers, ~40 clues) so the structure is demonstrable and queries
-return results out of the box. Scores and clue attributions are plausible
-examples, not an authoritative dataset — grow it by extending the CSVs.
+For a write-up of how crossword grids are filled — the constraint-satisfaction
+(CSP) formulation, search heuristics (MRV, LCV, arc consistency, backjumping),
+the scoring layer, and how it all maps onto this database — see
+[`docs/construction-algorithms.md`](docs/construction-algorithms.md). No fill
+engine is built yet; that document is the design groundwork for one.
+
+## Note on the data
+
+The **clues** and the curated **scores** in `data/*.csv` are a small illustrative
+set (5 sources, ~60 hand-scored answers, ~40 clues) — plausible examples, not an
+authoritative dataset. The bulk of the vocabulary comes from the bundled
+`wordlists/common.owl` (5k public-domain common words at a default score), giving
+~5,048 answers total. See [`docs/wordlists.md`](docs/wordlists.md) to import a
+larger, professionally scored list for real fill work.

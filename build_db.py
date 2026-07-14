@@ -2,7 +2,8 @@
 """Build crossword.db from schema.sql and the CSV seed files in data/.
 
 Reproducible and idempotent: deletes any existing crossword.db and rebuilds it
-from scratch. Uses only the Python standard library (sqlite3 + csv), so no
+from scratch from the CSV seeds in data/ plus any bundled word lists in
+wordlists/. Uses only the Python standard library (sqlite3 + csv), so no
 external dependencies and no sqlite3 CLI are required.
 
 Usage:
@@ -10,14 +11,18 @@ Usage:
 """
 
 import csv
+import glob
 import os
 import sqlite3
 import sys
+
+import import_wordlist
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.path.join(HERE, "crossword.db")
 SCHEMA_PATH = os.path.join(HERE, "schema.sql")
 DATA_DIR = os.path.join(HERE, "data")
+WORDLISTS_DIR = os.path.join(HERE, "wordlists")
 
 
 def read_csv(name):
@@ -83,11 +88,22 @@ def build():
         clue_rows,
     )
 
-    # Derive use_count from the number of clues on record per answer.
-    conn.execute(
-        "UPDATE answers SET use_count = "
-        "(SELECT COUNT(*) FROM clues WHERE clues.answer_id = answers.id)"
+    # Merge any bundled word lists (wordlists/*.owl, *.txt) into `answers`.
+    # These are plain/scored word lists that enlarge the fill vocabulary; they
+    # upsert, so the curated CSV seed's scores win only where they don't overlap.
+    wordlist_files = sorted(
+        glob.glob(os.path.join(WORDLISTS_DIR, "*.owl"))
+        + glob.glob(os.path.join(WORDLISTS_DIR, "*.txt"))
     )
+    for path in wordlist_files:
+        stats = import_wordlist.import_file(
+            conn, path, default_score=50, update_existing=False)
+        print(f"  wordlist {os.path.basename(path)}: "
+              f"+{stats['upserted']} upserted, "
+              f"{stats['skipped_invalid']} skipped")
+
+    # Derive use_count from the number of clues on record per answer.
+    import_wordlist.recompute_use_count(conn)
 
     conn.commit()
 
