@@ -162,20 +162,44 @@ So the database already provides the **domains, the pattern-matching primitive,
 and the value-ordering signal**. What it does *not* contain — and what a fill
 engine would add — is below.
 
-## What a future fill engine still needs (scoped as future work)
+## The fill engine — implemented in `fill.py`
 
-1. **A grid / slot model**: represent a grid of white/black cells, extract the
-   Across and Down slots, and record which slots cross at which cell (the
-   constraint graph).
-2. **The search engine**: backtracking with MRV variable ordering, score+LCV
-   value ordering, forward-checking/AC-3 propagation, backjumping, and restarts —
-   using `answers` (via the pattern query above) as the domain oracle.
-3. **Performance**: for a large imported word list, add in-memory
-   `(length, position, letter)` indexes so the pattern lookup keeps up with the
-   backtracking loop.
+The engine described above is built in [`../fill.py`](../fill.py). Each concept
+maps to a specific piece of code:
 
-None of that is built yet; this document exists so it can be built well when we
-get there.
+| Concept in this doc | Where it lives in `fill.py` |
+|---------------------|-----------------------------|
+| Grid / slot model, crossing graph | `Grid` (`_extract_slots`, `_build_crossings`) |
+| Domain oracle, `(length, position, letter)` index | `WordOracle` (`index`, `_matching_positions`) |
+| Pattern of a partial slot (`C_O__`) | `Grid.pattern` |
+| Backtracking search | `Filler._solve` |
+| MRV variable ordering | `Filler._select_slot` (fewest candidates; tie-break most crossings) |
+| Score-biased value ordering | `WordOracle` pre-sorts each length best-first; ties shuffled by seed |
+| Forward checking | `Filler._forward_check` |
+| Randomized restarts + time budget | `fill()` (reshuffles ties per attempt, bounded by `--max-seconds`) |
+| No repeated entries | `Filler.used` |
+
+Backjumping is **not** implemented — MRV + forward checking is enough for the
+grids this word list supports; it's the natural next optimization for harder
+grids.
+
+Run it:
+
+```sh
+python3 fill.py grids/square4.txt --seed 1
+python3 fill.py grids/rect45.txt --seed 7 --min-score 25
+```
+
+### Word-list size is the binding constraint (as predicted)
+
+The scoring section above claims word-list size dominates fill feasibility — and
+the engine demonstrates it concretely. With the bundled ~5k-word list (only 11
+three-letter words), the solver fills small open grids (4×4, 4×5 word squares)
+but **proves no fill exists** for a 5×5 or a denser 7×7: the mutual interlock of
+many equal-length words exceeds what 5,000 common words can satisfy. This is not
+an engine limitation — the search is complete — it's the word list. Importing a
+larger scored list (see [`wordlists.md`](wordlists.md)) is what unlocks bigger,
+black-squared grids; the fill engine is ready for it.
 
 ## References
 

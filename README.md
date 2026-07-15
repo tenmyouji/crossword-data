@@ -21,6 +21,9 @@ required. The schema and seed data are checked in so anyone can rebuild it.
 | `data/clues.csv` | Historical clues: `answer, source, clue, pub_date, day_of_week`. |
 | `wordlists/common.owl` | Bundled 5k common-word list (public-domain source; see docs). |
 | `queries.sql` | Example constructor queries. |
+| `fill.py` | Grid-fill engine: fills a grid template from the DB (CSP solver). |
+| `grids/` | Sample grid templates (`square4.txt`, `rect45.txt`). |
+| `test_fill.py` | Tests for the fill engine. |
 | `docs/construction-algorithms.md` | How crosswords are constructed (CSP fill) and how it maps here. |
 | `docs/wordlists.md` | Word-list sources, licensing, and how to import more. |
 
@@ -74,13 +77,31 @@ python3 -c "import sqlite3; [print(r) for r in sqlite3.connect('crossword.db').e
 See `queries.sql` for more (top fills by length, most-clued answers, the summary
 view, late-week/hard entries).
 
-## How crosswords are constructed
+## Filling a grid
 
-For a write-up of how crossword grids are filled — the constraint-satisfaction
-(CSP) formulation, search heuristics (MRV, LCV, arc consistency, backjumping),
-the scoring layer, and how it all maps onto this database — see
-[`docs/construction-algorithms.md`](docs/construction-algorithms.md). No fill
-engine is built yet; that document is the design groundwork for one.
+`fill.py` turns the database into finished puzzles: give it a grid template and
+it fills every Across/Down slot with real words, honoring crossings and
+preferring higher-scored fill. It's the CSP solver from the research doc
+(backtracking + MRV + forward checking, with `answers` as the word oracle).
+
+```sh
+python3 fill.py grids/square4.txt --seed 1
+python3 fill.py grids/rect45.txt --seed 7 --min-score 25
+python3 test_fill.py          # run the engine's tests
+```
+
+Template format: `#` = black square, `.` = empty white, `A`-`Z` = pre-filled.
+
+**Word-list size is the binding constraint.** With the bundled ~5k-word list the
+solver fills small open grids (4×4, 4×5) but *proves* no fill exists for a 5×5 or
+a dense 7×7 — the search is complete, so that's the word list talking, not the
+engine (exactly the point the research doc makes about list size). Import a larger
+scored list (see [`docs/wordlists.md`](docs/wordlists.md)) to fill bigger,
+black-squared grids.
+
+For the full write-up of how crossword grids are filled — the CSP formulation,
+search heuristics, the scoring layer, and how each maps onto this code and
+database — see [`docs/construction-algorithms.md`](docs/construction-algorithms.md).
 
 ## Note on the data
 
