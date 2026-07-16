@@ -1,0 +1,281 @@
+[
+  {
+    "size": 5,
+    "difficulty": "easy",
+    "sourceName": "easy-5-a",
+    "solutionRows": [
+      "HEART",
+      "O#N#H",
+      "TIGER",
+      "E#E#E",
+      "LARGE"
+    ],
+    "clues": {
+      "ANGER": "Strong displeasure",
+      "HEART": "It beats in your chest",
+      "HOTEL": "Place to stay overnight",
+      "LARGE": "Big",
+      "THREE": "One more than two",
+      "TIGER": "Striped big cat"
+    }
+  },
+  {
+    "size": 5,
+    "difficulty": "medium",
+    "sourceName": "medium-5-b",
+    "solutionRows": [
+      "HEART",
+      "O#N#H",
+      "TIGER",
+      "E#E#E",
+      "LARGE"
+    ],
+    "clues": {
+      "ANGER": "Strong displeasure",
+      "HEART": "It beats in your chest",
+      "HOTEL": "Place to stay overnight",
+      "LARGE": "Big",
+      "THREE": "One more than two",
+      "TIGER": "Striped big cat"
+    }
+  },
+  {
+    "size": 5,
+    "difficulty": "hard",
+    "sourceName": "hard-5-c",
+    "solutionRows": [
+      "HEART",
+      "O#N#H",
+      "TIGER",
+      "E#E#E",
+      "LARGE"
+    ],
+    "clues": {
+      "ANGER": "Strong displeasure",
+      "HEART": "It beats in your chest",
+      "HOTEL": "Place to stay overnight",
+      "LARGE": "Big",
+      "THREE": "One more than two",
+      "TIGER": "Striped big cat"
+    }
+  },
+  {
+    "size": 10,
+    "difficulty": "easy",
+    "sourceName": "easy-10-a",
+    "solutionRows": [
+      "HEART#####",
+      "O#N#H#####",
+      "TIGER#####",
+      "E#E#E#####",
+      "LARGE#####",
+      "#####TABLE",
+      "#####R#R#V",
+      "#####ALIVE",
+      "#####I#N#N",
+      "#####NIGHT"
+    ],
+    "clues": {
+      "ALIVE": "Not dead",
+      "ANGER": "Strong displeasure",
+      "BRING": "Carry along",
+      "EVENT": "Something that happens",
+      "HEART": "It beats in your chest",
+      "HOTEL": "Place to stay overnight",
+      "LARGE": "Big",
+      "NIGHT": "Dark hours",
+      "TABLE": "Furniture with legs",
+      "THREE": "One more than two",
+      "TIGER": "Striped big cat",
+      "TRAIN": "Locomotive"
+    }
+  },
+  {
+    "size": 10,
+    "difficulty": "medium",
+    "sourceName": "medium-10-b",
+    "solutionRows": [
+      "HEART#####",
+      "O#N#H#####",
+      "TIGER#####",
+      "E#E#E#####",
+      "LARGE#####",
+      "#####TABLE",
+      "#####R#R#V",
+      "#####ALIVE",
+      "#####I#N#N",
+      "#####NIGHT"
+    ],
+    "clues": {
+      "ALIVE": "Not dead",
+      "ANGER": "Strong displeasure",
+      "BRING": "Carry along",
+      "EVENT": "Something that happens",
+      "HEART": "It beats in your chest",
+      "HOTEL": "Place to stay overnight",
+      "LARGE": "Big",
+      "NIGHT": "Dark hours",
+      "TABLE": "Furniture with legs",
+      "THREE": "One more than two",
+      "TIGER": "Striped big cat",
+      "TRAIN": "Locomotive"
+    }
+  },
+  {
+    "size": 10,
+    "difficulty": "hard",
+    "sourceName": "hard-10-c",
+    "solutionRows": [
+      "HEART#####",
+      "O#N#H#####",
+      "TIGER#####",
+      "E#E#E#####",
+      "LARGE#####",
+      "#####TABLE",
+      "#####R#R#V",
+      "#####ALIVE",
+      "#####I#N#N",
+      "#####NIGHT"
+    ],
+    "clues": {
+      "ALIVE": "Not dead",
+      "ANGER": "Strong displeasure",
+      "BRING": "Carry along",
+      "EVENT": "Something that happens",
+      "HEART": "It beats in your chest",
+      "HOTEL": "Place to stay overnight",
+      "LARGE": "Big",
+      "NIGHT": "Dark hours",
+      "TABLE": "Furniture with legs",
+      "THREE": "One more than two",
+      "TIGER": "Striped big cat",
+      "TRAIN": "Locomotive"
+    }
+  },
+  {
+    "size": 15,
+    "difficulty": "easy",
+    "sourceName": "easy-15-a",
+    "solutionRows": [
+      "HEART##########",
+      "O#N#H##########",
+      "TIGER##########",
+      "E#E#E##########",
+      "LARGE##########",
+      "#####TABLE#####",
+      "#####R#R#V#####",
+      "#####ALIVE#####",
+      "#####I#N#N#####",
+      "#####NIGHT#####",
+      "##########GRASS",
+      "##########I#B#W",
+      "##########ALONE",
+      "##########N#V#E",
+      "##########TREAT"
+    ],
+    "clues": {
+      "ABOVE": "Higher than",
+      "ALIVE": "Not dead",
+      "ALONE": "By oneself",
+      "ANGER": "Strong displeasure",
+      "BRING": "Carry along",
+      "EVENT": "Something that happens",
+      "GIANT": "Huge being",
+      "GRASS": "Lawn cover",
+      "HEART": "It beats in your chest",
+      "HOTEL": "Place to stay overnight",
+      "LARGE": "Big",
+      "NIGHT": "Dark hours",
+      "SWEET": "Sugary",
+      "TABLE": "Furniture with legs",
+      "THREE": "One more than two",
+      "TIGER": "Striped big cat",
+      "TRAIN": "Locomotive",
+      "TREAT": "Special snack"
+    }
+  },
+  {
+    "size": 15,
+    "difficulty": "medium",
+    "sourceName": "medium-15-b",
+    "solutionRows": [
+      "HEART##########",
+      "O#N#H##########",
+      "TIGER##########",
+      "E#E#E##########",
+      "LARGE##########",
+      "#####TABLE#####",
+      "#####R#R#V#####",
+      "#####ALIVE#####",
+      "#####I#N#N#####",
+      "#####NIGHT#####",
+      "##########GRASS",
+      "##########I#B#C",
+      "##########ALONE",
+      "##########N#U#N",
+      "##########TITLE"
+    ],
+    "clues": {
+      "ABOUT": "Concerning",
+      "ALIVE": "Not dead",
+      "ALONE": "By oneself",
+      "ANGER": "Strong displeasure",
+      "BRING": "Carry along",
+      "EVENT": "Something that happens",
+      "GIANT": "Huge being",
+      "GRASS": "Lawn cover",
+      "HEART": "It beats in your chest",
+      "HOTEL": "Place to stay overnight",
+      "LARGE": "Big",
+      "NIGHT": "Dark hours",
+      "SCENE": "Place of action",
+      "TABLE": "Furniture with legs",
+      "THREE": "One more than two",
+      "TIGER": "Striped big cat",
+      "TITLE": "Name of a book",
+      "TRAIN": "Locomotive"
+    }
+  },
+  {
+    "size": 15,
+    "difficulty": "hard",
+    "sourceName": "hard-15-c",
+    "solutionRows": [
+      "HEART##########",
+      "O#N#H##########",
+      "TIGER##########",
+      "E#E#E##########",
+      "LARGE##########",
+      "#####TABLE#####",
+      "#####R#R#V#####",
+      "#####ALIVE#####",
+      "#####I#N#N#####",
+      "#####NIGHT#####",
+      "##########GRASS",
+      "##########I#L#W",
+      "##########ABOVE",
+      "##########N#N#E",
+      "##########TREAT"
+    ],
+    "clues": {
+      "ABOVE": "Higher than",
+      "ALIVE": "Not dead",
+      "ALONE": "By oneself",
+      "ANGER": "Strong displeasure",
+      "BRING": "Carry along",
+      "EVENT": "Something that happens",
+      "GIANT": "Huge being",
+      "GRASS": "Lawn cover",
+      "HEART": "It beats in your chest",
+      "HOTEL": "Place to stay overnight",
+      "LARGE": "Big",
+      "NIGHT": "Dark hours",
+      "SWEET": "Sugary",
+      "TABLE": "Furniture with legs",
+      "THREE": "One more than two",
+      "TIGER": "Striped big cat",
+      "TRAIN": "Locomotive",
+      "TREAT": "Special snack"
+    }
+  }
+]

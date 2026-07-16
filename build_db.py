@@ -102,6 +102,28 @@ def build():
               f"+{stats['upserted']} upserted, "
               f"{stats['skipped_invalid']} skipped")
 
+    # Curated entries: answer,score,clue. These are the app-quality words with
+    # real clues. Their scores WIN over the bulk word list (update on conflict),
+    # and each contributes a clue so the app-data export has clue coverage.
+    curated = read_csv("curated_entries.csv")
+    conn.executemany(
+        "INSERT INTO answers (answer, length, score) VALUES (?, ?, ?) "
+        "ON CONFLICT(answer) DO UPDATE SET score = excluded.score, "
+        "length = excluded.length",
+        [(r["answer"].strip().upper(), len(r["answer"].strip()), int(r["score"]))
+         for r in curated],
+    )
+    curated_answer_id = {
+        answer: aid
+        for aid, answer in conn.execute("SELECT id, answer FROM answers")
+    }
+    conn.executemany(
+        "INSERT INTO clues (answer_id, source_id, clue) VALUES (?, NULL, ?)",
+        [(curated_answer_id[r["answer"].strip().upper()], r["clue"].strip())
+         for r in curated],
+    )
+    print(f"  curated_entries.csv: {len(curated)} entries (scores + clues)")
+
     # Derive use_count from the number of clues on record per answer.
     import_wordlist.recompute_use_count(conn)
 

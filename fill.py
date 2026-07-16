@@ -60,9 +60,16 @@ class Slot:
 class Grid:
     """A crossword grid: black/white cells, the Across/Down slots, and crossings."""
 
-    def __init__(self, rows):
+    def __init__(self, rows, min_slot_len=MIN_LEN, allow_unchecked=False):
         # rows: list of strings, all same width, chars in {#, ., A-Z}
+        # min_slot_len: runs shorter than this are not treated as answers.
+        # allow_unchecked: if True, single white cells that are only in a longer
+        #   run in the *other* direction are permitted (the app's seed puzzles use
+        #   these unchecked squares); if False, every white cell must be in an
+        #   Across and a Down entry (fully-checked grids).
         self.source_rows = list(rows)  # pristine template, for clean restarts
+        self.min_slot_len = min_slot_len
+        self.allow_unchecked = allow_unchecked
         self.h = len(rows)
         self.w = len(rows[0]) if rows else 0
         if any(len(r) != self.w for r in rows):
@@ -85,6 +92,7 @@ class Grid:
         self.slots = []
         self._extract_slots()
         self._build_crossings()
+        self._validate_coverage()
 
     def is_white(self, r, c):
         return self.letters[r][c] != BLACK
@@ -114,16 +122,32 @@ class Grid:
                 sid = self._add_run(run, "D", sid, c)
 
     def _add_run(self, run, direction, sid, line_no):
-        if len(run) < MIN_LEN:
+        if len(run) < self.min_slot_len:
+            # A run of exactly 1 cell is an "unchecked" square in this direction,
+            # allowed only in allow_unchecked mode. Runs of 2..min-1 are never
+            # valid answers here (would need clues the app can't get), so reject.
+            if self.allow_unchecked and len(run) == 1:
+                return sid  # not a slot; the perpendicular word fills this cell
             r, c = run[0]
             raise ValueError(
                 f"{'row' if direction == 'A' else 'col'} {line_no}: white run of "
-                f"length {len(run)} at {r},{c} is shorter than the minimum {MIN_LEN}; "
-                f"every white cell must be in an Across and a Down entry of length "
-                f"≥ {MIN_LEN}"
+                f"length {len(run)} at {r},{c} is shorter than the minimum "
+                f"{self.min_slot_len}"
             )
         self.slots.append(Slot(sid, direction, run))
         return sid + 1
+
+    def _validate_coverage(self):
+        """Every white cell must belong to at least one slot (no stray cell)."""
+        covered = set()
+        for slot in self.slots:
+            covered.update(slot.cells)
+        for r in range(self.h):
+            for c in range(self.w):
+                if self.is_white(r, c) and (r, c) not in covered:
+                    raise ValueError(
+                        f"white cell {r},{c} is not part of any entry"
+                    )
 
     def _build_crossings(self):
         # cell -> position in its across slot and in its down slot
@@ -164,14 +188,20 @@ class WordOracle:
     index[L][(pos, letter)] -> set of positions into by_len[L].
     """
 
-    def __init__(self, db_path=DB_PATH, min_score=0, rng=None):
+    def __init__(self, db_path=DB_PATH, min_score=0, rng=None, require_clue=False):
         if not os.path.exists(db_path):
             raise FileNotFoundError(f"{db_path} not found -- run `python3 build_db.py`")
         rng = rng or random.Random(0)
+        # require_clue restricts the vocabulary to words that have a clue -- used
+        # when generating seed puzzles so every filled entry has a clue.
+        clue_filter = (
+            "AND EXISTS (SELECT 1 FROM clues WHERE clues.answer_id = answers.id) "
+            if require_clue else ""
+        )
         conn = sqlite3.connect(db_path)
         rows = conn.execute(
             "SELECT answer, score, use_count FROM answers WHERE score >= ? "
-            "AND length >= ?",
+            "AND length >= ? " + clue_filter,
             (min_score, MIN_LEN),
         ).fetchall()
         conn.close()
@@ -253,12 +283,15 @@ class _Timeout(Exception):
 
 
 class Filler:
-    def __init__(self, grid, oracle, deadline=None):
+    def __init__(self, grid, oracle, deadline=None, exclude=None):
         self.grid = grid
         self.oracle = oracle
         self.deadline = deadline
         self.assignment = {}   # slot_id -> word
-        self.used = set()      # words already placed (no repeated entries)
+        # words already "placed": pre-seeded with `exclude` so callers can keep
+        # words globally unique across several fills (e.g. blocks of one puzzle).
+        self._excluded = frozenset(exclude or ())
+        self.used = set(self._excluded)
         self.nodes = 0
 
     # -- placing / unplacing a word in the grid -- #
@@ -326,7 +359,7 @@ class Filler:
 
 
 def fill(grid, db_path=DB_PATH, min_score=0, seed=0, max_seconds=30.0,
-         max_restarts=8):
+         max_restarts=8, require_clue=False, exclude=None):
     """Fill `grid` in place. Returns the assignment dict, or raises NoFill.
 
     Randomized restarts: each attempt reshuffles equal-score ties (via the
@@ -339,8 +372,9 @@ def fill(grid, db_path=DB_PATH, min_score=0, seed=0, max_seconds=30.0,
         if time.time() >= overall_deadline:
             break
         oracle = WordOracle(db_path, min_score=min_score,
-                            rng=random.Random(seed + attempt))
-        filler = Filler(grid, oracle, deadline=overall_deadline)
+                            rng=random.Random(seed + attempt),
+                            require_clue=require_clue)
+        filler = Filler(grid, oracle, deadline=overall_deadline, exclude=exclude)
         try:
             if filler._solve():
                 return dict(filler.assignment)
@@ -348,7 +382,8 @@ def fill(grid, db_path=DB_PATH, min_score=0, seed=0, max_seconds=30.0,
             raise NoFill("no fill exists for this grid at the given min-score")
         except _Timeout:
             # Roll the partial assignment back and retry with new tie ordering.
-            grid.__init__(grid.source_rows)
+            grid.__init__(grid.source_rows, min_slot_len=grid.min_slot_len,
+                          allow_unchecked=grid.allow_unchecked)
             continue
     raise NoFill(f"no fill found within {max_seconds:g}s")
 

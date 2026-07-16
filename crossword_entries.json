@@ -1,0 +1,1507 @@
+[
+  {
+    "answer": "ABOUT",
+    "clue": "Concerning",
+    "score": 80
+  },
+  {
+    "answer": "ABOVE",
+    "clue": "Higher than",
+    "score": 80
+  },
+  {
+    "answer": "ACE",
+    "clue": "Tennis serve winner",
+    "score": 80
+  },
+  {
+    "answer": "ADOBE",
+    "clue": "Sun-dried brick",
+    "score": 66
+  },
+  {
+    "answer": "AGE",
+    "clue": "Number of years lived",
+    "score": 78
+  },
+  {
+    "answer": "AGREE",
+    "clue": "Share an opinion",
+    "score": 82
+  },
+  {
+    "answer": "AIR",
+    "clue": "What we breathe",
+    "score": 82
+  },
+  {
+    "answer": "ALERT",
+    "clue": "Watchful",
+    "score": 80
+  },
+  {
+    "answer": "ALIVE",
+    "clue": "Not dead",
+    "score": 80
+  },
+  {
+    "answer": "ALOE",
+    "clue": "Soothing succulent",
+    "score": 55
+  },
+  {
+    "answer": "ALONE",
+    "clue": "By oneself",
+    "score": 80
+  },
+  {
+    "answer": "ANGEL",
+    "clue": "Winged guardian",
+    "score": 80
+  },
+  {
+    "answer": "ANGER",
+    "clue": "Strong displeasure",
+    "score": 84
+  },
+  {
+    "answer": "ANIMAL",
+    "clue": "Living creature",
+    "score": 82
+  },
+  {
+    "answer": "ANOTHER",
+    "clue": "One more",
+    "score": 76
+  },
+  {
+    "answer": "APPLE",
+    "clue": "Orchard fruit",
+    "score": 86
+  },
+  {
+    "answer": "ARC",
+    "clue": "Curved line",
+    "score": 72
+  },
+  {
+    "answer": "AREA",
+    "clue": "Length times width",
+    "score": 72
+  },
+  {
+    "answer": "ARENA",
+    "clue": "Sports venue",
+    "score": 78
+  },
+  {
+    "answer": "ARIA",
+    "clue": "Opera solo",
+    "score": 60
+  },
+  {
+    "answer": "ART",
+    "clue": "Museum display",
+    "score": 80
+  },
+  {
+    "answer": "BAKE",
+    "clue": "Cook in an oven",
+    "score": 78
+  },
+  {
+    "answer": "BALL",
+    "clue": "Round toy",
+    "score": 84
+  },
+  {
+    "answer": "BALLOON",
+    "clue": "Party floater",
+    "score": 78
+  },
+  {
+    "answer": "BAND",
+    "clue": "Musical group",
+    "score": 80
+  },
+  {
+    "answer": "BAR",
+    "clue": "Place for a drink",
+    "score": 78
+  },
+  {
+    "answer": "BASKET",
+    "clue": "Woven carrier",
+    "score": 78
+  },
+  {
+    "answer": "BAT",
+    "clue": "Baseball swinger",
+    "score": 80
+  },
+  {
+    "answer": "BEACH",
+    "clue": "Sandy shore",
+    "score": 84
+  },
+  {
+    "answer": "BEAR",
+    "clue": "Woodland omnivore",
+    "score": 82
+  },
+  {
+    "answer": "BED",
+    "clue": "Place to sleep",
+    "score": 82
+  },
+  {
+    "answer": "BEDROOM",
+    "clue": "Place to sleep",
+    "score": 78
+  },
+  {
+    "answer": "BEE",
+    "clue": "Honey maker",
+    "score": 78
+  },
+  {
+    "answer": "BEGIN",
+    "clue": "Start",
+    "score": 82
+  },
+  {
+    "answer": "BELL",
+    "clue": "It rings",
+    "score": 80
+  },
+  {
+    "answer": "BIG",
+    "clue": "Not small",
+    "score": 82
+  },
+  {
+    "answer": "BIRD",
+    "clue": "Feathered flier",
+    "score": 86
+  },
+  {
+    "answer": "BLANKET",
+    "clue": "Bed cover",
+    "score": 78
+  },
+  {
+    "answer": "BLAST",
+    "clue": "Sudden explosion",
+    "score": 82
+  },
+  {
+    "answer": "BLOOM",
+    "clue": "Come into flower",
+    "score": 80
+  },
+  {
+    "answer": "BLUE",
+    "clue": "Sky color",
+    "score": 86
+  },
+  {
+    "answer": "BOAT",
+    "clue": "Water vessel",
+    "score": 84
+  },
+  {
+    "answer": "BOOK",
+    "clue": "Bound pages to read",
+    "score": 88
+  },
+  {
+    "answer": "BOTTLE",
+    "clue": "Water holder",
+    "score": 78
+  },
+  {
+    "answer": "BOX",
+    "clue": "Cardboard container",
+    "score": 80
+  },
+  {
+    "answer": "BRAIN",
+    "clue": "Thinking organ",
+    "score": 84
+  },
+  {
+    "answer": "BRAVE",
+    "clue": "Full of courage",
+    "score": 82
+  },
+  {
+    "answer": "BREAD",
+    "clue": "Bakery loaf",
+    "score": 84
+  },
+  {
+    "answer": "BRICK",
+    "clue": "Building block",
+    "score": 78
+  },
+  {
+    "answer": "BRIDGE",
+    "clue": "River crosser",
+    "score": 80
+  },
+  {
+    "answer": "BRING",
+    "clue": "Carry along",
+    "score": 80
+  },
+  {
+    "answer": "BROWN",
+    "clue": "Chocolate color",
+    "score": 80
+  },
+  {
+    "answer": "BUTTON",
+    "clue": "Shirt fastener",
+    "score": 76
+  },
+  {
+    "answer": "CAB",
+    "clue": "City taxi",
+    "score": 74
+  },
+  {
+    "answer": "CAKE",
+    "clue": "Birthday dessert",
+    "score": 84
+  },
+  {
+    "answer": "CALM",
+    "clue": "Free of worry",
+    "score": 80
+  },
+  {
+    "answer": "CANDLE",
+    "clue": "Wax light",
+    "score": 78
+  },
+  {
+    "answer": "CARD",
+    "clue": "Deck member",
+    "score": 80
+  },
+  {
+    "answer": "CASTLE",
+    "clue": "Royal fortress",
+    "score": 80
+  },
+  {
+    "answer": "CAT",
+    "clue": "Feline pet",
+    "score": 88
+  },
+  {
+    "answer": "CHAIR",
+    "clue": "Seat with a back",
+    "score": 84
+  },
+  {
+    "answer": "CHART",
+    "clue": "Data diagram",
+    "score": 78
+  },
+  {
+    "answer": "CHESS",
+    "clue": "Board game with kings",
+    "score": 80
+  },
+  {
+    "answer": "CHICKEN",
+    "clue": "Coop bird",
+    "score": 80
+  },
+  {
+    "answer": "CIRCLE",
+    "clue": "Round shape",
+    "score": 80
+  },
+  {
+    "answer": "CITY",
+    "clue": "Large town",
+    "score": 84
+  },
+  {
+    "answer": "CLEAN",
+    "clue": "Free of dirt",
+    "score": 82
+  },
+  {
+    "answer": "CLEAR",
+    "clue": "Easy to see through",
+    "score": 80
+  },
+  {
+    "answer": "CLIMB",
+    "clue": "Go up",
+    "score": 80
+  },
+  {
+    "answer": "CLOCK",
+    "clue": "It tells time",
+    "score": 82
+  },
+  {
+    "answer": "CLOUD",
+    "clue": "Sky puff",
+    "score": 82
+  },
+  {
+    "answer": "COAST",
+    "clue": "Where land meets sea",
+    "score": 78
+  },
+  {
+    "answer": "COLD",
+    "clue": "Not warm",
+    "score": 84
+  },
+  {
+    "answer": "COLOR",
+    "clue": "Red or blue",
+    "score": 82
+  },
+  {
+    "answer": "CORN",
+    "clue": "Cob crop",
+    "score": 80
+  },
+  {
+    "answer": "COW",
+    "clue": "Farm animal that moos",
+    "score": 80
+  },
+  {
+    "answer": "CRANE",
+    "clue": "Long-necked bird",
+    "score": 76
+  },
+  {
+    "answer": "CROWN",
+    "clue": "Royal headpiece",
+    "score": 80
+  },
+  {
+    "answer": "CUP",
+    "clue": "Coffee holder",
+    "score": 82
+  },
+  {
+    "answer": "DANCE",
+    "clue": "Move to music",
+    "score": 84
+  },
+  {
+    "answer": "DARK",
+    "clue": "Without light",
+    "score": 82
+  },
+  {
+    "answer": "DAY",
+    "clue": "Twenty-four hours",
+    "score": 88
+  },
+  {
+    "answer": "DEEP",
+    "clue": "Far down",
+    "score": 80
+  },
+  {
+    "answer": "DESERT",
+    "clue": "Dry sandy land",
+    "score": 78
+  },
+  {
+    "answer": "DESK",
+    "clue": "Office furniture",
+    "score": 80
+  },
+  {
+    "answer": "DINNER",
+    "clue": "Evening meal",
+    "score": 80
+  },
+  {
+    "answer": "DOG",
+    "clue": "Loyal pet",
+    "score": 90
+  },
+  {
+    "answer": "DOLPHIN",
+    "clue": "Smart sea mammal",
+    "score": 80
+  },
+  {
+    "answer": "DOOR",
+    "clue": "Room entrance",
+    "score": 84
+  },
+  {
+    "answer": "DREAM",
+    "clue": "Sleeping vision",
+    "score": 82
+  },
+  {
+    "answer": "DRINK",
+    "clue": "Beverage",
+    "score": 82
+  },
+  {
+    "answer": "DRIVE",
+    "clue": "Operate a car",
+    "score": 80
+  },
+  {
+    "answer": "DRUM",
+    "clue": "Percussion instrument",
+    "score": 78
+  },
+  {
+    "answer": "DUCK",
+    "clue": "Pond bird",
+    "score": 82
+  },
+  {
+    "answer": "EACH",
+    "clue": "Every one",
+    "score": 78
+  },
+  {
+    "answer": "EAGLE",
+    "clue": "National bird of the USA",
+    "score": 82
+  },
+  {
+    "answer": "EAR",
+    "clue": "Organ of hearing",
+    "score": 80
+  },
+  {
+    "answer": "EARTH",
+    "clue": "Our planet",
+    "score": 84
+  },
+  {
+    "answer": "EASY",
+    "clue": "Not difficult",
+    "score": 82
+  },
+  {
+    "answer": "EGG",
+    "clue": "Breakfast staple",
+    "score": 82
+  },
+  {
+    "answer": "END",
+    "clue": "Final part",
+    "score": 84
+  },
+  {
+    "answer": "EPEE",
+    "clue": "Fencing sword",
+    "score": 42
+  },
+  {
+    "answer": "ERA",
+    "clue": "Pitcher's stat",
+    "score": 45
+  },
+  {
+    "answer": "ERIE",
+    "clue": "Lake bordering Ohio",
+    "score": 48
+  },
+  {
+    "answer": "ETA",
+    "clue": "Airport board abbr.",
+    "score": 40
+  },
+  {
+    "answer": "EVENT",
+    "clue": "Something that happens",
+    "score": 80
+  },
+  {
+    "answer": "EYE",
+    "clue": "Organ of sight",
+    "score": 84
+  },
+  {
+    "answer": "FACE",
+    "clue": "Front of the head",
+    "score": 84
+  },
+  {
+    "answer": "FAN",
+    "clue": "Cooling device",
+    "score": 78
+  },
+  {
+    "answer": "FARM",
+    "clue": "Place with crops",
+    "score": 82
+  },
+  {
+    "answer": "FIELD",
+    "clue": "Open grassy land",
+    "score": 80
+  },
+  {
+    "answer": "FILM",
+    "clue": "Movie",
+    "score": 80
+  },
+  {
+    "answer": "FIRE",
+    "clue": "Flames and heat",
+    "score": 86
+  },
+  {
+    "answer": "FISH",
+    "clue": "Gilled swimmer",
+    "score": 84
+  },
+  {
+    "answer": "FLAME",
+    "clue": "Fire's tongue",
+    "score": 80
+  },
+  {
+    "answer": "FLASH",
+    "clue": "Quick burst of light",
+    "score": 78
+  },
+  {
+    "answer": "FLOOR",
+    "clue": "Bottom of a room",
+    "score": 80
+  },
+  {
+    "answer": "FLOWER",
+    "clue": "Garden bloom",
+    "score": 84
+  },
+  {
+    "answer": "FOOD",
+    "clue": "What we eat",
+    "score": 84
+  },
+  {
+    "answer": "FOREST",
+    "clue": "Dense woods",
+    "score": 82
+  },
+  {
+    "answer": "FOX",
+    "clue": "Cunning canine",
+    "score": 78
+  },
+  {
+    "answer": "FREEDOM",
+    "clue": "State of being free",
+    "score": 80
+  },
+  {
+    "answer": "FRESH",
+    "clue": "Newly made",
+    "score": 82
+  },
+  {
+    "answer": "FRIEND",
+    "clue": "Buddy or pal",
+    "score": 84
+  },
+  {
+    "answer": "FROG",
+    "clue": "Hopping amphibian",
+    "score": 80
+  },
+  {
+    "answer": "FRONT",
+    "clue": "Opposite of back",
+    "score": 80
+  },
+  {
+    "answer": "FRUIT",
+    "clue": "Apple or pear",
+    "score": 84
+  },
+  {
+    "answer": "GAME",
+    "clue": "Fun competition",
+    "score": 84
+  },
+  {
+    "answer": "GARDEN",
+    "clue": "Place to grow plants",
+    "score": 82
+  },
+  {
+    "answer": "GATE",
+    "clue": "Fence opening",
+    "score": 80
+  },
+  {
+    "answer": "GHOST",
+    "clue": "Spooky spirit",
+    "score": 80
+  },
+  {
+    "answer": "GIANT",
+    "clue": "Huge being",
+    "score": 80
+  },
+  {
+    "answer": "GLASS",
+    "clue": "Window material",
+    "score": 80
+  },
+  {
+    "answer": "GOLD",
+    "clue": "Precious metal",
+    "score": 84
+  },
+  {
+    "answer": "GRAND",
+    "clue": "Impressively large",
+    "score": 78
+  },
+  {
+    "answer": "GRAPE",
+    "clue": "Vine fruit",
+    "score": 80
+  },
+  {
+    "answer": "GRASS",
+    "clue": "Lawn cover",
+    "score": 82
+  },
+  {
+    "answer": "GREEN",
+    "clue": "Grass color",
+    "score": 84
+  },
+  {
+    "answer": "HAND",
+    "clue": "End of the arm",
+    "score": 84
+  },
+  {
+    "answer": "HAPPY",
+    "clue": "Full of joy",
+    "score": 86
+  },
+  {
+    "answer": "HAT",
+    "clue": "Head covering",
+    "score": 80
+  },
+  {
+    "answer": "HEART",
+    "clue": "It beats in your chest",
+    "score": 88
+  },
+  {
+    "answer": "HERO",
+    "clue": "Brave saver of the day",
+    "score": 84
+  },
+  {
+    "answer": "HOME",
+    "clue": "Where you live",
+    "score": 86
+  },
+  {
+    "answer": "HORSE",
+    "clue": "Rideable animal",
+    "score": 84
+  },
+  {
+    "answer": "HOTEL",
+    "clue": "Place to stay overnight",
+    "score": 80
+  },
+  {
+    "answer": "HOUSE",
+    "clue": "Family dwelling",
+    "score": 86
+  },
+  {
+    "answer": "ICE",
+    "clue": "Frozen water",
+    "score": 84
+  },
+  {
+    "answer": "IDEA",
+    "clue": "Brainstorm result",
+    "score": 80
+  },
+  {
+    "answer": "INK",
+    "clue": "Pen fluid",
+    "score": 76
+  },
+  {
+    "answer": "IOTA",
+    "clue": "Tiny bit",
+    "score": 52
+  },
+  {
+    "answer": "IRON",
+    "clue": "Wrinkle remover",
+    "score": 78
+  },
+  {
+    "answer": "ISLAND",
+    "clue": "Land surrounded by water",
+    "score": 82
+  },
+  {
+    "answer": "JAR",
+    "clue": "Glass container",
+    "score": 74
+  },
+  {
+    "answer": "JOY",
+    "clue": "Great happiness",
+    "score": 80
+  },
+  {
+    "answer": "JUMP",
+    "clue": "Leap upward",
+    "score": 80
+  },
+  {
+    "answer": "JUNGLE",
+    "clue": "Dense tropical forest",
+    "score": 80
+  },
+  {
+    "answer": "KEY",
+    "clue": "It opens a lock",
+    "score": 82
+  },
+  {
+    "answer": "KING",
+    "clue": "Male monarch",
+    "score": 82
+  },
+  {
+    "answer": "KITCHEN",
+    "clue": "Cooking room",
+    "score": 80
+  },
+  {
+    "answer": "KITE",
+    "clue": "Flier on a string",
+    "score": 80
+  },
+  {
+    "answer": "LAKE",
+    "clue": "Inland water",
+    "score": 84
+  },
+  {
+    "answer": "LAMP",
+    "clue": "Light source",
+    "score": 80
+  },
+  {
+    "answer": "LARGE",
+    "clue": "Big",
+    "score": 82
+  },
+  {
+    "answer": "LAUGH",
+    "clue": "React to a joke",
+    "score": 82
+  },
+  {
+    "answer": "LEAF",
+    "clue": "Part of a tree",
+    "score": 80
+  },
+  {
+    "answer": "LEARN",
+    "clue": "Gain knowledge",
+    "score": 82
+  },
+  {
+    "answer": "LEG",
+    "clue": "Limb for walking",
+    "score": 80
+  },
+  {
+    "answer": "LEMON",
+    "clue": "Sour yellow fruit",
+    "score": 80
+  },
+  {
+    "answer": "LETTER",
+    "clue": "Mailed message",
+    "score": 80
+  },
+  {
+    "answer": "LIGHT",
+    "clue": "Opposite of dark",
+    "score": 84
+  },
+  {
+    "answer": "LION",
+    "clue": "King of the jungle",
+    "score": 84
+  },
+  {
+    "answer": "LOVE",
+    "clue": "Deep affection",
+    "score": 86
+  },
+  {
+    "answer": "MACHINE",
+    "clue": "Mechanical device",
+    "score": 78
+  },
+  {
+    "answer": "MAP",
+    "clue": "Travel guide",
+    "score": 82
+  },
+  {
+    "answer": "MARKET",
+    "clue": "Place to shop",
+    "score": 78
+  },
+  {
+    "answer": "MONEY",
+    "clue": "Cash and coins",
+    "score": 84
+  },
+  {
+    "answer": "MONKEY",
+    "clue": "Swinging primate",
+    "score": 80
+  },
+  {
+    "answer": "MOON",
+    "clue": "Night sky orb",
+    "score": 86
+  },
+  {
+    "answer": "MORNING",
+    "clue": "Start of the day",
+    "score": 80
+  },
+  {
+    "answer": "MOUNT",
+    "clue": "Climb onto",
+    "score": 76
+  },
+  {
+    "answer": "MOUSE",
+    "clue": "Small rodent",
+    "score": 82
+  },
+  {
+    "answer": "MUSIC",
+    "clue": "Melody and rhythm",
+    "score": 86
+  },
+  {
+    "answer": "NACHO",
+    "clue": "Loaded chip",
+    "score": 76
+  },
+  {
+    "answer": "NEST",
+    "clue": "Bird's home",
+    "score": 80
+  },
+  {
+    "answer": "NET",
+    "clue": "Tennis divider",
+    "score": 78
+  },
+  {
+    "answer": "NETWORK",
+    "clue": "Connected system",
+    "score": 76
+  },
+  {
+    "answer": "NIGHT",
+    "clue": "Dark hours",
+    "score": 84
+  },
+  {
+    "answer": "NORTH",
+    "clue": "Compass direction",
+    "score": 80
+  },
+  {
+    "answer": "NOTE",
+    "clue": "Short message",
+    "score": 80
+  },
+  {
+    "answer": "OBOE",
+    "clue": "Double-reed instrument",
+    "score": 58
+  },
+  {
+    "answer": "OCEAN",
+    "clue": "Vast salt water",
+    "score": 84
+  },
+  {
+    "answer": "OFTEN",
+    "clue": "Many times",
+    "score": 78
+  },
+  {
+    "answer": "OGRE",
+    "clue": "Shrek, for one",
+    "score": 56
+  },
+  {
+    "answer": "OKRA",
+    "clue": "Gumbo vegetable",
+    "score": 60
+  },
+  {
+    "answer": "OPEN",
+    "clue": "Not shut",
+    "score": 82
+  },
+  {
+    "answer": "ORANGE",
+    "clue": "Citrus fruit",
+    "score": 82
+  },
+  {
+    "answer": "OREO",
+    "clue": "Sandwich cookie",
+    "score": 60
+  },
+  {
+    "answer": "OVEN",
+    "clue": "Baking appliance",
+    "score": 80
+  },
+  {
+    "answer": "OWL",
+    "clue": "Nocturnal bird",
+    "score": 78
+  },
+  {
+    "answer": "PAINT",
+    "clue": "Wall coating",
+    "score": 80
+  },
+  {
+    "answer": "PAPER",
+    "clue": "Writing sheet",
+    "score": 82
+  },
+  {
+    "answer": "PARK",
+    "clue": "Green public space",
+    "score": 82
+  },
+  {
+    "answer": "PARTY",
+    "clue": "Festive gathering",
+    "score": 82
+  },
+  {
+    "answer": "PEACE",
+    "clue": "Calm and quiet",
+    "score": 82
+  },
+  {
+    "answer": "PEN",
+    "clue": "Writing tool",
+    "score": 80
+  },
+  {
+    "answer": "PENCIL",
+    "clue": "Writing tool with lead",
+    "score": 80
+  },
+  {
+    "answer": "PHONE",
+    "clue": "Calling device",
+    "score": 84
+  },
+  {
+    "answer": "PIANO",
+    "clue": "Keyboard instrument",
+    "score": 82
+  },
+  {
+    "answer": "PICTURE",
+    "clue": "Framed image",
+    "score": 80
+  },
+  {
+    "answer": "PIE",
+    "clue": "Dessert with a crust",
+    "score": 82
+  },
+  {
+    "answer": "PIXEL",
+    "clue": "Screen dot",
+    "score": 78
+  },
+  {
+    "answer": "PLANET",
+    "clue": "Orbiting world",
+    "score": 82
+  },
+  {
+    "answer": "PLANT",
+    "clue": "Garden grower",
+    "score": 82
+  },
+  {
+    "answer": "PLATE",
+    "clue": "Dinner dish",
+    "score": 80
+  },
+  {
+    "answer": "POWER",
+    "clue": "Energy or strength",
+    "score": 82
+  },
+  {
+    "answer": "PURPLE",
+    "clue": "Violet shade",
+    "score": 80
+  },
+  {
+    "answer": "QUARK",
+    "clue": "Subatomic particle",
+    "score": 80
+  },
+  {
+    "answer": "QUICK",
+    "clue": "Fast",
+    "score": 80
+  },
+  {
+    "answer": "QUIET",
+    "clue": "Making no noise",
+    "score": 82
+  },
+  {
+    "answer": "RADIO",
+    "clue": "Dashboard fixture",
+    "score": 68
+  },
+  {
+    "answer": "RAIN",
+    "clue": "Falling drops",
+    "score": 84
+  },
+  {
+    "answer": "RAINBOW",
+    "clue": "Arc of colors",
+    "score": 82
+  },
+  {
+    "answer": "RING",
+    "clue": "Finger jewelry",
+    "score": 80
+  },
+  {
+    "answer": "RIVER",
+    "clue": "Flowing water",
+    "score": 84
+  },
+  {
+    "answer": "ROAD",
+    "clue": "Route for cars",
+    "score": 82
+  },
+  {
+    "answer": "ROBOT",
+    "clue": "Mechanical helper",
+    "score": 80
+  },
+  {
+    "answer": "ROCK",
+    "clue": "Solid stone",
+    "score": 82
+  },
+  {
+    "answer": "ROCKET",
+    "clue": "Space launcher",
+    "score": 80
+  },
+  {
+    "answer": "ROSE",
+    "clue": "Thorny flower",
+    "score": 82
+  },
+  {
+    "answer": "ROUND",
+    "clue": "Circle-shaped",
+    "score": 80
+  },
+  {
+    "answer": "ROYAL",
+    "clue": "Fit for a king",
+    "score": 78
+  },
+  {
+    "answer": "RUN",
+    "clue": "Move quickly on foot",
+    "score": 82
+  },
+  {
+    "answer": "SALSA",
+    "clue": "Dip with chips",
+    "score": 72
+  },
+  {
+    "answer": "SALT",
+    "clue": "Seasoning mineral",
+    "score": 80
+  },
+  {
+    "answer": "SAND",
+    "clue": "Beach grains",
+    "score": 80
+  },
+  {
+    "answer": "SCENE",
+    "clue": "Place of action",
+    "score": 82
+  },
+  {
+    "answer": "SEA",
+    "clue": "Large body of salt water",
+    "score": 84
+  },
+  {
+    "answer": "SHARP",
+    "clue": "Not dull",
+    "score": 80
+  },
+  {
+    "answer": "SHINE",
+    "clue": "Give off light",
+    "score": 80
+  },
+  {
+    "answer": "SHIP",
+    "clue": "Ocean vessel",
+    "score": 82
+  },
+  {
+    "answer": "SHOE",
+    "clue": "Foot covering",
+    "score": 82
+  },
+  {
+    "answer": "SHORE",
+    "clue": "Water's edge",
+    "score": 80
+  },
+  {
+    "answer": "SILVER",
+    "clue": "Shiny gray metal",
+    "score": 78
+  },
+  {
+    "answer": "SKY",
+    "clue": "Where clouds float",
+    "score": 84
+  },
+  {
+    "answer": "SMALL",
+    "clue": "Little",
+    "score": 82
+  },
+  {
+    "answer": "SMILE",
+    "clue": "Happy expression",
+    "score": 84
+  },
+  {
+    "answer": "SMOKE",
+    "clue": "Fire's cloud",
+    "score": 80
+  },
+  {
+    "answer": "SNAKE",
+    "clue": "Legless reptile",
+    "score": 82
+  },
+  {
+    "answer": "SNOW",
+    "clue": "Winter flakes",
+    "score": 84
+  },
+  {
+    "answer": "SONG",
+    "clue": "Tune with words",
+    "score": 84
+  },
+  {
+    "answer": "SOUND",
+    "clue": "What you hear",
+    "score": 82
+  },
+  {
+    "answer": "SOUTH",
+    "clue": "Compass direction",
+    "score": 80
+  },
+  {
+    "answer": "SPACE",
+    "clue": "The final frontier",
+    "score": 82
+  },
+  {
+    "answer": "SPARK",
+    "clue": "Tiny fire bit",
+    "score": 78
+  },
+  {
+    "answer": "SPICE",
+    "clue": "Flavor booster",
+    "score": 78
+  },
+  {
+    "answer": "SPRING",
+    "clue": "Season after winter",
+    "score": 80
+  },
+  {
+    "answer": "STAR",
+    "clue": "Twinkler at night",
+    "score": 86
+  },
+  {
+    "answer": "STATION",
+    "clue": "Train stop",
+    "score": 78
+  },
+  {
+    "answer": "STONE",
+    "clue": "Piece of rock",
+    "score": 82
+  },
+  {
+    "answer": "STORM",
+    "clue": "Wild weather",
+    "score": 82
+  },
+  {
+    "answer": "STORY",
+    "clue": "Tale to tell",
+    "score": 84
+  },
+  {
+    "answer": "SUGAR",
+    "clue": "Sweetener",
+    "score": 82
+  },
+  {
+    "answer": "SUMMER",
+    "clue": "Warmest season",
+    "score": 84
+  },
+  {
+    "answer": "SUN",
+    "clue": "Star at our center",
+    "score": 88
+  },
+  {
+    "answer": "SUNSET",
+    "clue": "Dusk sky show",
+    "score": 80
+  },
+  {
+    "answer": "SWEET",
+    "clue": "Sugary",
+    "score": 82
+  },
+  {
+    "answer": "TABLE",
+    "clue": "Furniture with legs",
+    "score": 84
+  },
+  {
+    "answer": "TANGO",
+    "clue": "Ballroom dance",
+    "score": 74
+  },
+  {
+    "answer": "TEA",
+    "clue": "Hot steeped drink",
+    "score": 84
+  },
+  {
+    "answer": "TEACH",
+    "clue": "Give lessons",
+    "score": 80
+  },
+  {
+    "answer": "THREE",
+    "clue": "One more than two",
+    "score": 84
+  },
+  {
+    "answer": "THUNDER",
+    "clue": "Storm's rumble",
+    "score": 80
+  },
+  {
+    "answer": "TIGER",
+    "clue": "Striped big cat",
+    "score": 84
+  },
+  {
+    "answer": "TITLE",
+    "clue": "Name of a book",
+    "score": 78
+  },
+  {
+    "answer": "TOAST",
+    "clue": "Browned bread",
+    "score": 78
+  },
+  {
+    "answer": "TOP",
+    "clue": "Highest point",
+    "score": 80
+  },
+  {
+    "answer": "TOWER",
+    "clue": "Tall structure",
+    "score": 80
+  },
+  {
+    "answer": "TOY",
+    "clue": "Child's plaything",
+    "score": 80
+  },
+  {
+    "answer": "TRAIN",
+    "clue": "Locomotive",
+    "score": 82
+  },
+  {
+    "answer": "TREAT",
+    "clue": "Special snack",
+    "score": 80
+  },
+  {
+    "answer": "TREE",
+    "clue": "Tall woody plant",
+    "score": 86
+  },
+  {
+    "answer": "TRUCK",
+    "clue": "Big hauling vehicle",
+    "score": 80
+  },
+  {
+    "answer": "VAN",
+    "clue": "Boxy vehicle",
+    "score": 74
+  },
+  {
+    "answer": "WALTZ",
+    "clue": "Three-quarter-time dance",
+    "score": 76
+  },
+  {
+    "answer": "WATER",
+    "clue": "Clear drink",
+    "score": 86
+  },
+  {
+    "answer": "WAVE",
+    "clue": "Ocean swell",
+    "score": 80
+  },
+  {
+    "answer": "WEB",
+    "clue": "Spider's trap",
+    "score": 78
+  },
+  {
+    "answer": "WHALE",
+    "clue": "Ocean giant",
+    "score": 82
+  },
+  {
+    "answer": "WHEEL",
+    "clue": "It rolls",
+    "score": 80
+  },
+  {
+    "answer": "WIND",
+    "clue": "Moving air",
+    "score": 80
+  },
+  {
+    "answer": "WINTER",
+    "clue": "Coldest season",
+    "score": 84
+  },
+  {
+    "answer": "WOLF",
+    "clue": "Howling canine",
+    "score": 80
+  },
+  {
+    "answer": "WORLD",
+    "clue": "The whole earth",
+    "score": 84
+  },
+  {
+    "answer": "WRITE",
+    "clue": "Put words on paper",
+    "score": 82
+  },
+  {
+    "answer": "YELLOW",
+    "clue": "Sun color",
+    "score": 82
+  },
+  {
+    "answer": "YETI",
+    "clue": "Abominable Snowman",
+    "score": 68
+  },
+  {
+    "answer": "YOUNG",
+    "clue": "Not old",
+    "score": 80
+  },
+  {
+    "answer": "ZEBRA",
+    "clue": "Striped equine",
+    "score": 72
+  },
+  {
+    "answer": "ZEST",
+    "clue": "Grated citrus peel",
+    "score": 74
+  },
+  {
+    "answer": "ZOO",
+    "clue": "Home to caged animals",
+    "score": 80
+  }
+]
